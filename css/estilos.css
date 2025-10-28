@@ -1,21 +1,60 @@
 
-
-.linea1 {
-    color: black;
+* {
+    box-sizing: content-box;
 }
 
-.linea2 {
-    color: aqua;
+
+.contenedor {
+    background-color: aqua;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 40px;
+    display: flex;
+    
+
+
+
 }
 
-.linea3 {
-    color: brown;
+.cajita{
+      background-color: #f1f1f1;
+  margin: 10px;
+  padding: 20px;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+
 }
 
-#texto1 {
-    font-size: 24px;
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 2fr;
+  gap: 3px;
+  background-color: dodgerblue;
+  padding: 5px;
 }
-
-#texto2 {
-    font-size: 10px;
+.container div {
+  background-color: white;
+  padding: 10px;
+}
+.container div.header {
+  grid-area: header;
+  text-align: center;
+}
+.container div.menu {
+  grid-area: menu;
+}
+.container div.content {
+  grid-area: content;
+}
+.container div.footer {
+  grid-area: footer;
+  text-align: center;  
 }
